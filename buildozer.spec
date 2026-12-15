@@ -1,6 +1,6 @@
 [app]
-title = Gestion Solde
-package.name = gestionsolde
+title = Send Email
+package.name = sendemail
 package.domain = org.example
 
 source.dir = .
